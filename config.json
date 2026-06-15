@@ -1,0 +1,78 @@
+{
+  "assistant_name": "Dhanesh",
+  "wake_words": ["computer", "mini", "hey mini"],
+  "greeting": "Hi Dhanesh, how can I help?",
+  "gemini_model": "gemini-2.5-flash",
+  "vosk_model_path": "models/vosk-model-small-en-us-0.15",
+  "command_timeout_seconds": 8,
+  "allow_full_power": true,
+
+  "apps": {
+    "vs code": {
+      "path": "code",
+      "shell": true,
+      "process": "Code.exe"
+    },
+    "notepad": {
+      "path": "notepad.exe",
+      "process": "notepad.exe"
+    },
+    "chrome": {
+      "path": "C:\\Program Files (x86)\\Google\\Chrome\\Application\\chrome.exe",
+      "process": "chrome.exe",
+      "allow_multiple": true
+    },
+    "calculator": {
+      "path": "calc.exe",
+      "process": "Calculator.exe"
+    },
+    "file explorer": {
+      "path": "explorer.exe",
+      "process": "explorer.exe"
+    },
+    "mongo": {
+      "path": "C:\\Users\\HP\\AppData\\Local\\MongoDBCompass\\MongoDBCompass.exe",
+      "process": "MongoDBCompass.exe"
+    },
+    "mongo compass": {
+      "path": "C:\\Users\\HP\\AppData\\Local\\MongoDBCompass\\MongoDBCompass.exe",
+      "process": "MongoDBCompass.exe"
+    }
+  },
+
+  "chrome_default_profile": "Profile 41",
+  "chrome_profiles": {
+    "dhanesh": "Profile 41",
+    "dhanesh pacchipulusu": "Profile 41",
+    "work": "Profile 41",
+    "person 1": "Default",
+    "default": "Default",
+    "venkatesh": "Profile 2",
+    "renuka": "Profile 1",
+    "vrsec": "Profile 19",
+    "tarun": "Profile 20",
+    "jahnavi": "Profile 42",
+    "pranay": "Profile 44"
+  },
+
+  "websites": {
+    "youtube": "https://www.youtube.com",
+    "gmail": "https://mail.google.com",
+    "google": "https://www.google.com",
+    "maps": "https://maps.google.com",
+    "google maps": "https://maps.google.com",
+    "whatsapp": "https://web.whatsapp.com",
+    "github": "https://github.com",
+    "chatgpt": "https://chat.openai.com",
+    "gemini": "https://gemini.google.com",
+    "linkedin": "https://www.linkedin.com",
+    "twitter": "https://twitter.com",
+    "x": "https://x.com",
+    "instagram": "https://www.instagram.com",
+    "netflix": "https://www.netflix.com",
+    "amazon": "https://www.amazon.in",
+    "stackoverflow": "https://stackoverflow.com"
+  },
+
+  "default_search_engine": "https://www.google.com/search?q="
+}
